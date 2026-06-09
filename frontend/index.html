@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Code Maniac - Online Java Editor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Monaco Editor -->
+    <link rel="stylesheet" data-name="vs/editor/editor.main" href="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.50.0/min/vs/editor/editor.main.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>🚀 Java Code Maniac</h1>
+                <p>Write. Compile. Execute. Learn.</p>
+            </div>
+            <nav class="nav">
+                <button id="runBtn" class="btn btn-primary" title="Run Code (Ctrl+Enter)">
+                    ▶️ Run Code
+                </button>
+                <button id="clearBtn" class="btn btn-secondary" title="Clear Editor">
+                    🗑️ Clear
+                </button>
+                <button id="shareBtn" class="btn btn-secondary" title="Share Code">
+                    📤 Share
+                </button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Editor Section -->
+            <section class="editor-section">
+                <div class="editor-header">
+                    <h2>Code Editor</h2>
+                    <div class="editor-info">
+                        <span id="charCount">Characters: 0</span>
+                        <span id="lineCount">Lines: 1</span>
+                    </div>
+                </div>
+                <div id="editor" class="editor"></div>
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+                <div class="output-header">
+                    <h2>Output</h2>
+                    <div class="output-controls">
+                        <span id="executionTime" class="execution-time"></span>
+                        <button id="copyOutputBtn" class="btn btn-small" title="Copy Output">
+                            📋 Copy
+                        </button>
+                    </div>
+                </div>
+                <div id="output" class="output"></div>
+            </section>
+        </main>
+
+        <!-- Status Bar -->
+        <footer class="status-bar">
+            <span id="status" class="status-text">Ready</span>
+            <span id="apiStatus" class="api-status">Backend: Checking...</span>
+        </footer>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner hidden">
+        <div class="spinner"></div>
+        <p>Executing code...</p>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.50.0/min/vs/loader.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/editor.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
